@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\techno1.props" />
+</Project>
